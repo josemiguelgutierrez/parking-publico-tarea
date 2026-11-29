@@ -26,7 +26,7 @@ PSP · Tema 6 · 2.º A DAM · 2026/2027 · Nombre y apellidos: José Miguel Gut
 
 ### Nivel 1
 1. No falla siempre. Lo ejecuté 10 veces y casi siempre salía bien, solo alguna vez salía ERROR. Pero no es correcto, porque entre mirar si hay plaza y entrar se puede seguir colando otro coche, solo que pasa menos.
-2. No se arregla nada. Es lo mismo: lee, resta y guarda, y otro hilo se puede meter en medio. Además el fallo está en que el if y la resta van separados.
+2. No se arregla nada. Es lo mismo, ya que lee, resta y guarda, y otro hilo se puede meter en medio. Además el fallo está en que el if y la resta van separados.
 
 ### Nivel 2
 3. Que el número ya no sería el suyo. Cuando sale de entrar() suelta el cerrojo y otro coche puede entrar o salir antes de que lea, y mostraría las plazas mal.
