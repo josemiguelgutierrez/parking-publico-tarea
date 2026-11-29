@@ -6,10 +6,10 @@ PSP · Tema 6 · 2.º A DAM · 2026/2027 · Nombre y apellidos: José Miguel Gut
 
 | Nivel | Clase | Qué hay que hacer | Hecho |
 |---|---|---|---|
-| 1 | `Nivel1SinControl` | Ejecutar y observar (no se cambia el código) | ☑ |
-| 2 | `Nivel2Synchronized` | TODO 2a-2c | ☑ |
-| 3 | `Nivel3Semaforos` | TODO 3a-3g | ☑ |
-| 4 | `Nivel4Monitor` | TODO 4a-4c | ☑ |
+| 1 | `Nivel1SinControl` | Ejecutar y observar (no se cambia el código) | Sí |
+| 2 | `Nivel2Synchronized` | TODO 2a-2c | Sí |
+| 3 | `Nivel3Semaforos` | TODO 3a-3g | Sí |
+| 4 | `Nivel4Monitor` | TODO 4a-4c | Sí |
 
 ## Capturas
 
