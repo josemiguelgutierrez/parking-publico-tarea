@@ -25,7 +25,7 @@ PSP · Tema 6 · 2.º A DAM · 2026/2027 · Nombre y apellidos: José Miguel Gut
 ## Respuestas a «Para pensar»
 
 ### Nivel 1
-1. No falla siempre. Lo ejecuté 10 veces y casi siempre salía bien, solo alguna vez salía ERROR. Pero no es correcto, porque entre mirar si hay plaza y entrar se puede seguir colando otro coche, solo que pasa menos.
+1. No falla siempre. Lo ejecuté 10 veces y casi siempre salía bien, solo alguna vez salía "ERROR". Pero no es correcto, porque entre mirar si hay plaza y entrar se puede seguir colando otro coche, solo que pasa menos.
 2. No se arregla nada. Es lo mismo, ya que lee, resta y guarda, y otro hilo se puede meter en medio. Además el fallo está en que el if y la resta van separados.
 
 ### Nivel 2
@@ -33,7 +33,7 @@ PSP · Tema 6 · 2.º A DAM · 2026/2027 · Nombre y apellidos: José Miguel Gut
 4. Puede fallar la de la caja, porque dos coches pueden pagar a la vez y se pierde un pago. También la de las plazas libres al cerrar.
 
 ### Nivel 3
-5. Sin el true ya no se respeta el orden, uno que llega después se puede colar. Con muchos coches alguno podría quedarse esperando siempre sin entrar (inanición).
+5. Sin el true ya no se respeta el orden, uno que llega después se puede colar. Con muchos coches alguno podría quedarse esperando siempre sin entrar, que sería inanición.
 6. Si salta una excepción con el coche dentro, el release() no se hace y esa plaza se pierde para siempre. El parking se queda con menos plazas.
 7. Con 2 podrían pagar dos a la vez en el cajero, y ya no sería un solo cajero. Con 0 nadie puede pagar, el primero se queda esperando para siempre y el programa se bloquea.
 
