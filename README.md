@@ -1,6 +1,6 @@
 # Tarea · Parking público · Semáforos, synchronized y monitores
 
-PSP · Tema 6 · 2.º A DAM · 2026/2027 · Nombre y apellidos: José Miguel Gutiérrez López
+PSP · 2.º DAM · José Miguel Gutiérrez López
 
 ## Estado de la tarea
 
